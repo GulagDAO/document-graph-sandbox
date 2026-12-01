@@ -1,0 +1,20 @@
+{
+  "frontend/src/App.tsx": "Main application component with authentication flow, profile setup, error boundary wrapping, and theme provider for proper initialization and error handling.",
+  "frontend/src/hooks/useQueries.ts": "Comprehensive React Query hooks for backend operations including documents, relationships, user profiles, Document Library operations, and a new useGetGraphNodes hook that fetches NodeData directly from the backend's getGraphNodes method with ID, Title, and Category fields.",
+  "frontend/src/components/MainLayout.tsx": "Main application layout with header navigation, view switching between Graph Editor and Document Library, loading states, and error boundary wrapping for each view.",
+  "frontend/src/components/GraphView.tsx": "Interactive force-directed graph visualization using HTML Canvas with zoom, pan, node dragging, and document selection features without category legend data.",
+  "frontend/src/components/DocumentsView.tsx": "Document list view with search functionality and grid layout of document cards with create/edit functionality, without category and tag filtering.",
+  "frontend/src/components/DocumentCard.tsx": "Individual document card component displaying title, content preview, metadata, categories, tags, and edit/delete actions without author checking since the author field was removed.",
+  "frontend/src/components/DocumentEditorDialog.tsx": "Modal dialog for creating and editing documents with title, content, category, and tag selection.",
+  "frontend/src/components/DocumentDetailPanel.tsx": "Side panel displaying detailed document information, metadata, categories, tags, and relationships with ability to add new relationships.",
+  "frontend/src/components/RelationshipDialog.tsx": "Modal dialog for creating relationships between documents with target selection, relationship type, properties, and bidirectional option.",
+  "frontend/src/components/AdminPanel.tsx": "Simplified admin panel displaying a message that category, tag, and relationship type management features are not yet implemented in the backend.",
+  "frontend/src/components/ProfileSetupModal.tsx": "Modal dialog for first-time user profile setup requiring name entry before accessing the application.",
+  "frontend/src/pages/LoginPage.tsx": "Landing page with hero image, feature highlights, and Internet Identity login button.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring purple/blue primary colors for both light and dark modes.",
+  "frontend/src/hooks/useEditor.ts": "Placeholder editor initialization function for template compatibility.",
+  "frontend/src/config.ts": "Configuration loader and actor factory for backend canister communication with environment-based settings.",
+  "frontend/src/pages/DocumentLibraryPage.tsx": "Document Library page with file upload, metadata management, and proper loading states with null-safe rendering for tags and summaries.",
+  "frontend/src/pages/GraphEditorPage.tsx": "Interactive force-directed graph visualization using HTML Canvas that displays nodes with ID, Title, and Category fields from the backend's getGraphNodes method, supports zoom, pan, node dragging, relationship creation using default relationship type (null), and shows comprehensive statistics.",
+  "frontend/src/components/ErrorBoundary.tsx": "React error boundary component that catches rendering errors and displays a user-friendly error screen with reload functionality to prevent blank screens."
+}
